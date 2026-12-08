@@ -5,4 +5,4 @@ document.querySelectorAll("[data-estimator]").forEach(form=>{
  form.addEventListener("change",update);update();
 });
 const inquiry=document.querySelector("#project-intake");
-if(inquiry){const link=inquiry.querySelector("[data-email]");const update=()=>{const fields=[...inquiry.querySelectorAll("input,select,textarea")];const body=fields.map(f=>f.dataset.label+": "+f.value).join("\n");link.href="mailto:hello@cairnvelle.com?subject="+encodeURIComponent("Website project inquiry")+"&body="+encodeURIComponent(body);};inquiry.addEventListener("input",update);inquiry.addEventListener("change",update);update();}
+if(inquiry){const link=inquiry.querySelector("[data-email]");const update=()=>{const fields=[...inquiry.querySelectorAll("input,select,textarea")];const body=fields.map(f=>f.dataset.label+": "+f.value).join("\n");link.href="mailto:general@cairnvelle.com?subject="+encodeURIComponent("Website project inquiry")+"&body="+encodeURIComponent(body);};inquiry.addEventListener("input",update);inquiry.addEventListener("change",update);update();}
